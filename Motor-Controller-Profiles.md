@@ -14,7 +14,7 @@
 * It has four LED  light, representing speed, direction, and status.
 * For status, it can show if the robot is functioning properly or not.
 
-3. 1. Victor SP:
+3. Victor SP:
 * Small, relative lightweight (.23lb)
 * A bit pricey (60 dollars)
 * Has PWM
