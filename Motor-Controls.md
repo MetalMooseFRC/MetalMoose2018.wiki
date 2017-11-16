@@ -1,11 +1,11 @@
 # Options for Motor Control
 
-## PID
+## PID Control
 [Lecture](http://courses.csail.mit.edu/6.141/spring2011/pub/lectures/Lec03-MotorControl.pdf) on PID and Bang-bang
-## Bang-bang
+## Bang-bang Control
 Go to [this](https://www.vexforum.com/index.php/17027-bang-bang-code/0) link for example code.
 
-## Take Back Half
+## Take-Back-Half Algorithm
 
 ### Resources
 * [Paper](https://pqdtopen.proquest.com/doc/885003184.html?FMT=AI) by Christopher Samuel Harper
