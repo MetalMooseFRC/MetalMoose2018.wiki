@@ -3,6 +3,11 @@
 [Lecture](http://courses.csail.mit.edu/6.141/spring2011/pub/lectures/Lec03-MotorControl.pdf) on PID and Bang-bang.
 
 Example code can be found [here](https://github.com/tekdemo/MiniPID-Java/tree/master/src/com/stormbots).
+
+### Description
+
+The PID controller stands for Proportional Integral Derivative Controller. The purpose of the PID controller is to compensate for any error in the movement of the robot and allows it to correct itself without being caught in a loop. The PID controller sets up an equation with which it is able to calculate the robot's margin of error and make up for that. However, the mathematical focus of the PID controller is a double-edged sword. Although it is able to be very accurate due to its use of calculations, the PID is very hard to set up because of how complicated the calculus behind the PID is.
+
 # Bang-bang Control
 ### Resources
 Go to [this](https://www.vexforum.com/index.php/17027-bang-bang-code/0) link for example code.
