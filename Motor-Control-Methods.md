@@ -27,3 +27,7 @@ Bang-Bang control is a binary-central system for regulating motor speed. It uses
 * A brief [introduction](http://www.electronicdesign.com/analog/take-back-half-novel-integrating-temperature-control-algorithm) to Take-Back-Half algorithm with temperature control system. 
 * A java implementation of Take-Back-Half algorithm for FRC by team 751 [here](https://github.com/team751/2013RobotCode/blob/master/src/org/team751/speedcontrol/TakeBackHalfSpeedController.java).
 * A stellar resource that describes the Take-Back-Half method in terms of a robotic ball shooter wheel; found [here](http://www.theroboticist.org/wp-content/uploads/2014/11/TBHalgorithm.pdf).
+
+### Description
+
+Take-Back-Half is a control method which incrementally corrects the speed based the error measured from the last time the target speed was reached. Once it has crossed the target speed, it adjusts the current speed by one-half the error. 
