@@ -30,4 +30,4 @@ Bang-Bang control is a binary-central system for regulating motor speed. It uses
 
 ### Description
 
-Take-Back-Half is a control method which incrementally corrects the speed based the error measured from the last time the target speed was reached. Once it has crossed the target speed, it adjusts the current speed by one-half the error. 
+Take-Back-Half is a control method which incrementally corrects the speed based the error measured from the last time the target speed was reached. Once it has crossed the target speed, it adjusts the current speed by one-half the error. The graph on page 58 of the paper linked to above may help show this process.
