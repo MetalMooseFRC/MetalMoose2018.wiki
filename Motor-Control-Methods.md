@@ -1,5 +1,6 @@
 # PID Control
-[Lecture](http://courses.csail.mit.edu/6.141/spring2011/pub/lectures/Lec03-MotorControl.pdf) on PID and Bang-bang
+[Lecture](http://courses.csail.mit.edu/6.141/spring2011/pub/lectures/Lec03-MotorControl.pdf) on PID and Bang-bang.
+
 Example code can be found [here](https://github.com/tekdemo/MiniPID-Java/tree/master/src/com/stormbots).
 # Bang-bang Control
 ### Resources
