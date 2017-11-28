@@ -1,1 +1,1 @@
-Follow instructions in the following [link](https://wpilib.screenstepslive.com/s/currentCS/m/getting_started/l/599679-installing-eclipse-c-java) from official FRC website.
+Follow instructions in the following [link](https://wpilib.screenstepslive.com/s/currentCS/m/getting_started/l/599679-installing-eclipse-c-java) from official FRC website. Make sure that you only follow the instructions for getting Java programs, as that is what we will be using in the code.
