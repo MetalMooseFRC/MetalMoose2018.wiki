@@ -5,7 +5,7 @@
 ## Bang-bang Control
 ### Resources
 Go to [this](https://www.vexforum.com/index.php/17027-bang-bang-code/0) link for example code.
-### Description:
+### Description
 
 Bang-Bang control is a binary-central system for regulating motor speed. It uses an if-else loop that checks whether the motor speed is above or below the target speed. If it is higher, it will cut power to the motor and will send power if the current speed is under the target. It is doing this quickly, so it constantly attempts to reach the target speed, and it gets continually more accurate. Shown below is a photograph from a lecture that shows the oscillation of motor in an oven's heater as the program attempts to adjust to the new target heat.
 
